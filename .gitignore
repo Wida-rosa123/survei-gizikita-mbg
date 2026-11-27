@@ -1,0 +1,52 @@
+
+# =====================================
+# GIZIKITA MBG - GITIGNORE
+# PHP Native + MySQL
+# =====================================
+
+# File konfigurasi rahasia
+.env
+.env.*
+!.env.example
+
+# Log dan file sementara
+*.log
+*.tmp
+*.temp
+
+# File backup
+*.bak
+*.old
+*.backup
+*.zip
+
+# Database lokal dan backup
+*.sqlite
+*.sqlite3
+*.db
+database_backup/
+backup/
+
+# Folder dependency
+/vendor/
+
+# Cache
+/cache/
+/tmp/
+
+# File sistem Windows
+Thumbs.db
+Desktop.ini
+
+# File sistem macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# File konfigurasi lokal
+config/database.local.php
+
+# File hasil pengujian
+coverage/
